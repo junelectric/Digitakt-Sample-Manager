@@ -1,0 +1,51 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+        000000000000000000000029 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Localization.swift; path = "Sources/DT2SampleManager/Localization.swift"; sourceTree = "<group>"; };
+        00000000000000000000002A = { isa = PBXBuildFile; fileRef = 000000000000000000000029; };
+		00000000000000000000000D = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "App.swift"; path = "Sources/DT2SampleManager/App.swift"; sourceTree = "<group>"; };
+		00000000000000000000000E = { isa = PBXBuildFile; fileRef = 00000000000000000000000D; };
+		00000000000000000000000F = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Audition.swift"; path = "Sources/DT2SampleManager/Audition.swift"; sourceTree = "<group>"; };
+		000000000000000000000010 = { isa = PBXBuildFile; fileRef = 00000000000000000000000F; };
+		000000000000000000000011 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DriveCopy.swift"; path = "Sources/DT2SampleManager/DriveCopy.swift"; sourceTree = "<group>"; };
+		000000000000000000000012 = { isa = PBXBuildFile; fileRef = 000000000000000000000011; };
+		000000000000000000000013 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DriveDeletion.swift"; path = "Sources/DT2SampleManager/DriveDeletion.swift"; sourceTree = "<group>"; };
+		000000000000000000000014 = { isa = PBXBuildFile; fileRef = 000000000000000000000013; };
+		000000000000000000000015 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ElektronRead.swift"; path = "Sources/DT2SampleManager/ElektronRead.swift"; sourceTree = "<group>"; };
+		000000000000000000000016 = { isa = PBXBuildFile; fileRef = 000000000000000000000015; };
+		000000000000000000000017 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Library.swift"; path = "Sources/DT2SampleManager/Library.swift"; sourceTree = "<group>"; };
+		000000000000000000000018 = { isa = PBXBuildFile; fileRef = 000000000000000000000017; };
+		000000000000000000000019 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MIDI.swift"; path = "Sources/DT2SampleManager/MIDI.swift"; sourceTree = "<group>"; };
+		00000000000000000000001A = { isa = PBXBuildFile; fileRef = 000000000000000000000019; };
+		00000000000000000000001B = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RAMEditing.swift"; path = "Sources/DT2SampleManager/RAMEditing.swift"; sourceTree = "<group>"; };
+		00000000000000000000001C = { isa = PBXBuildFile; fileRef = 00000000000000000000001B; };
+		00000000000000000000001D = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RAMRegistration.swift"; path = "Sources/DT2SampleManager/RAMRegistration.swift"; sourceTree = "<group>"; };
+		00000000000000000000001E = { isa = PBXBuildFile; fileRef = 00000000000000000000001D; };
+		00000000000000000000001F = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SampleTable.swift"; path = "Sources/DT2SampleManager/SampleTable.swift"; sourceTree = "<group>"; };
+		000000000000000000000020 = { isa = PBXBuildFile; fileRef = 00000000000000000000001F; };
+		000000000000000000000021 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Store.swift"; path = "Sources/DT2SampleManager/Store.swift"; sourceTree = "<group>"; };
+		000000000000000000000022 = { isa = PBXBuildFile; fileRef = 000000000000000000000021; };
+		000000000000000000000023 = { isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		000000000000000000000024 = { isa = PBXBuildFile; fileRef = 000000000000000000000023; };
+		000000000000000000000007 = { isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Digitakt Sample Manager.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000002 = { isa = PBXGroup; children = (000000000000000000000003, 000000000000000000000004, 000000000000000000000005,); sourceTree = "<group>"; };
+		000000000000000000000003 = { isa = PBXGroup; children = (00000000000000000000000D, 00000000000000000000000F, 000000000000000000000011, 000000000000000000000013, 000000000000000000000015, 000000000000000000000017, 000000000000000000000019, 00000000000000000000001B, 00000000000000000000001D, 00000000000000000000001F, 000000000000000000000021, 000000000000000000000029,); name = Sources; sourceTree = "<group>"; };
+		000000000000000000000004 = { isa = PBXGroup; children = (000000000000000000000023,); name = Resources; sourceTree = "<group>"; };
+		000000000000000000000005 = { isa = PBXGroup; children = (000000000000000000000007,); name = Products; sourceTree = "<group>"; };
+		000000000000000000000008 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (00000000000000000000000E, 000000000000000000000010, 000000000000000000000012, 000000000000000000000014, 000000000000000000000016, 000000000000000000000018, 00000000000000000000001A, 00000000000000000000001C, 00000000000000000000001E, 000000000000000000000020, 000000000000000000000022, 00000000000000000000002A,); runOnlyForDeploymentPostprocessing = 0; };
+		000000000000000000000009 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		00000000000000000000000A = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (000000000000000000000024,); runOnlyForDeploymentPostprocessing = 0; };
+		000000000000000000000006 = { isa = PBXNativeTarget; buildConfigurationList = 00000000000000000000000C; buildPhases = (000000000000000000000008, 000000000000000000000009, 00000000000000000000000A,); buildRules = (); dependencies = (); name = DT2SampleManager; productName = "Digitakt Sample Manager"; productReference = 000000000000000000000007; productType = "com.apple.product-type.application"; };
+		000000000000000000000025 = { isa = XCBuildConfiguration; buildSettings = { MACOSX_DEPLOYMENT_TARGET = "14.0"; SDKROOT = "macosx"; SWIFT_VERSION = "6.0"; CLANG_ENABLE_MODULES = "YES"; DEBUG_INFORMATION_FORMAT = "dwarf"; SWIFT_COMPILATION_MODE = "singlefile"; }; name = Debug; };
+		000000000000000000000026 = { isa = XCBuildConfiguration; buildSettings = { MACOSX_DEPLOYMENT_TARGET = "14.0"; SDKROOT = "macosx"; SWIFT_VERSION = "6.0"; CLANG_ENABLE_MODULES = "YES"; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; SWIFT_COMPILATION_MODE = "wholemodule"; }; name = Release; };
+		00000000000000000000000B = { isa = XCConfigurationList; buildConfigurations = (000000000000000000000025, 000000000000000000000026,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		000000000000000000000027 = { isa = XCBuildConfiguration; buildSettings = { MACOSX_DEPLOYMENT_TARGET = "14.0"; SDKROOT = "macosx"; SWIFT_VERSION = "6.0"; CLANG_ENABLE_MODULES = "YES"; ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon"; PRODUCT_NAME = "Digitakt Sample Manager"; PRODUCT_MODULE_NAME = "DT2SampleManager"; PRODUCT_BUNDLE_IDENTIFIER = "com.dt2samplemanager.app"; GENERATE_INFOPLIST_FILE = "YES"; INFOPLIST_FILE = "AppInfo.plist"; INFOPLIST_KEY_CFBundleDisplayName = "Digitakt Sample Manager"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music"; MARKETING_VERSION = "1.0.1"; CURRENT_PROJECT_VERSION = "18"; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = "Manual"; ENABLE_APP_SANDBOX = "NO"; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+		000000000000000000000028 = { isa = XCBuildConfiguration; buildSettings = { MACOSX_DEPLOYMENT_TARGET = "14.0"; SDKROOT = "macosx"; SWIFT_VERSION = "6.0"; CLANG_ENABLE_MODULES = "YES"; ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon"; PRODUCT_NAME = "Digitakt Sample Manager"; PRODUCT_MODULE_NAME = "DT2SampleManager"; PRODUCT_BUNDLE_IDENTIFIER = "com.dt2samplemanager.app"; GENERATE_INFOPLIST_FILE = "YES"; INFOPLIST_FILE = "AppInfo.plist"; INFOPLIST_KEY_CFBundleDisplayName = "Digitakt Sample Manager"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music"; MARKETING_VERSION = "1.0.1"; CURRENT_PROJECT_VERSION = "18"; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = "Manual"; ENABLE_APP_SANDBOX = "NO"; SWIFT_OPTIMIZATION_LEVEL = "-O"; }; name = Release; };
+		00000000000000000000000C = { isa = XCConfigurationList; buildConfigurations = (000000000000000000000027, 000000000000000000000028,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		000000000000000000000001 = { isa = PBXProject; attributes = { LastSwiftUpdateCheck = 2700; LastUpgradeCheck = 2700; }; buildConfigurationList = 00000000000000000000000B; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base, ja); mainGroup = 000000000000000000000002; productRefGroup = 000000000000000000000005; projectDirPath = ""; projectRoot = ""; targets = (000000000000000000000006,); };
+	};
+	rootObject = 000000000000000000000001;
+}
