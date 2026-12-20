@@ -6,7 +6,7 @@ Elektron Digitakt / Digitakt II向け、macOSのネイティブサンプル管�
 
 ![Digitakt IIの+DriveとProject RAMを表示した2ペイン画面](docs/screenshots/digitakt-ii-project-ram.webp)
 
-**v1.0.1 公開候補版（build 18）** · macOS 14以降 · USB MIDI · 日本語／英語対応
+**v1.0.1（build 18）** · macOS 14以降 · USB MIDI · 日本語／英語対応
 
 > [!IMPORTANT]
 > 本アプリはElektron公式製品ではありません。パターン、トラック、サンプルロックの参照番号は変更しません。作曲前のサンプル整理を想定しているため、実機を編集する前にプロジェクトをバックアップしてください。

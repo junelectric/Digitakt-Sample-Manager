@@ -8,7 +8,7 @@ Make your samples easier to find, audition and organize — from +Drive to Proje
 
 Digitakt Sample Manager started with a simple frustration: a sample library is only useful if you can find the right sound quickly and put it exactly where you want it. This is a tool built by a Digitakt user, for Digitakt users.
 
-**Version 1.0.1 — release candidate** · macOS 14 or later · Native SwiftUI / AppKit · USB MIDI
+**Version 1.0.1 (build 18)** · macOS 14 or later · Native SwiftUI / AppKit · USB MIDI
 
 ![Digitakt Sample Manager connected to Digitakt II via USB, showing +Drive samples and Project RAM side by side](docs/screenshots/digitakt-ii-project-ram.webp)
 
@@ -39,7 +39,7 @@ Development hardware included Digitakt II OS 1.16 and original Digitakt OS 1.53.
 
 Version 1.0.1 is based on stable 1.0.0. It selects Japanese when the first preferred application language is Japanese and English otherwise. The application supports macOS per-app language preferences; restart after changing the language. The maintainer reported successful localization testing (build 17) on macOS; the screenshot above shows a live Digitakt II running OS 1.17. Build 18 replaces the app icon and documentation only. Other firmware versions remain subject to testing.
 
-For Japanese users: [original Japanese 1.0.0 development notes](README.ja.md).
+For Japanese users: [Japanese README](README.ja.md).
 
 ## Build and run
 
